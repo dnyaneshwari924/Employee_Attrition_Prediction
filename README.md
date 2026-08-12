@@ -95,6 +95,4 @@ This project is for **educational/academic purposes only**. Predictions are base
 **Dnyaneshwari Jogdand**
 MCA Student, Zeal Institute of Business Administration, Computer Application and Research, Pune
 
-## 📄 License
 
-This project is open source and available under the [MIT License](LICENSE).
